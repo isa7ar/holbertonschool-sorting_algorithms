@@ -1,14 +1,15 @@
 #include "sort.h"
 
 /**
- * bubble_sort - Sorts an array using bubble sort
- * @array: Array of integers
- * @size: Number of elements
+ * bubble_sort - Sorts an array using the Bubble sort algorithm
+ * @array: Array of integers to sort
+ * @size: Number of elements in the array
  */
 void bubble_sort(int *array, size_t size)
 {
 	size_t i, j;
-	int temp, swapped;
+	int temp;
+	int swapped;
 
 	if (array == NULL || size < 2)
 		return;
